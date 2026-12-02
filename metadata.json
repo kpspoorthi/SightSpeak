@@ -1,0 +1,6 @@
+{
+  "name": "SightMate AI",
+  "description": "Universal Offline AI Vision, Voice, Accessibility and Phone-Control Assistant — Your Eyes. Your Voice. Your Companion.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
